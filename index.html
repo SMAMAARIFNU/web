@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMA Negeri Contoh</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #004080;
+      color: white;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+    header img {
+      height: 60px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    nav {
+      background: #0066cc;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+      background: url('https://picsum.photos/1200/400?random=1') no-repeat center center/cover;
+      color: white;
+    }
+    .hero h2 {
+      font-size: 32px;
+      text-shadow: 2px 2px 5px black;
+    }
+    .content {
+      padding: 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .content h3 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Logo_Sekolah.png/120px-Logo_Sekolah.png" alt="Logo Sekolah">
+    <h1>SMA Islam Ma'arif NU Pangkalan Bun</h1>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#">Beranda</a>
+    <a href="#">Profil</a>
+    <a href="#">Kegiatan</a>
+    <a href="#">Kontak</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Selamat Datang di Website Resmi SMA Islam Ma'arif NU Pangkalan Bun</h2>
+  </section>
+
+  <!-- Content -->
+  <div class="content">
+    <h3>Galeri Kegiatan</h3>
+    <div class="gallery">
+      <img src="https://picsum.photos/400/300?random=2" alt="Kegiatan 1">
+      <img src="https://picsum.photos/400/300?random=3" alt="Kegiatan 2">
+      <img src="https://picsum.photos/400/300?random=4" alt="Kegiatan 3">
+      <img src="https://picsum.photos/400/300?random=5" alt="Kegiatan 4">
+      <img src="https://picsum.photos/400/300?random=6" alt="Kegiatan 5">
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 SMA Islam Ma'arif NU Pangkalan Bun. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
